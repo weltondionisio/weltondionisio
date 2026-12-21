@@ -13,6 +13,21 @@
 <a href="https://www.instagram.com/dr.dosdados/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/otto-ig-mobile.webp"><img src="./perfil/verde/otto-ig.webp" width="100%" alt="IG para divulgação científica — Falo sobre dados, ciência e tecnologia no @dr.dosdados"></picture></a>
 </p>
 
+<!-- ORCID:START -->
+<p>
+<a href="https://orcid.org/0000-0002-3847-4418"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/orcid-v1-mobile.webp"><img src="./perfil/artigos/orcid-v1.webp" width="100%" alt="Artigos recentes — Ver ORCID de Welton Dionisio-da-Silva"></picture></a><br>
+<a href="https://doi.org/10.1186/s12889-026-30152-y"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/9289c06552bd-v1-mobile.webp"><img src="./perfil/artigos/9289c06552bd-v1.webp" width="100%" alt="2026 · BMC Public Health — The invisible stings: public healthcare access as an intrinsic source of bias in reported scorpion stings — DOI 10.1186/s12889-026-30152-y"></picture></a><br>
+<a href="https://doi.org/10.1111/eth.70083"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/fe5e720b13af-v1-mobile.webp"><img src="./perfil/artigos/fe5e720b13af-v1.webp" width="100%" alt="2026 · Ethology — She Doesn’t Whisper: Female-Prominent Stridulation Shaped by Morphology in a Buthid Scorpion and Insights on Its Function — DOI 10.1111/eth.70083"></picture></a><br>
+<a href="https://doi.org/10.1007/s12526-026-01678-6"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/5976f29c22ec-v1-mobile.webp"><img src="./perfil/artigos/5976f29c22ec-v1.webp" width="100%" alt="2026 · Marine Biodiversity — Where are the babies? Habitat preference of post-larval stages of Holothuroidea (Dendrochirotida) along the Brazilian coast — DOI 10.1007/s12526-026-01678-6"></picture></a><br>
+<a href="https://doi.org/10.1007/s00435-024-00689-w"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/2228b99de9ae-v1-mobile.webp"><img src="./perfil/artigos/2228b99de9ae-v1.webp" width="100%" alt="2025 · Zoomorphology — Growth paths: morphological and morphometric traits throughout life stages of the sea cucumber Thyonidium seguroensis (Deichmann 1930) (Dendrochirotida: Thyonidiidae) — DOI 10.1007/s00435-024-00689-w"></picture></a><br>
+<a href="https://doi.org/10.1093/biolinnean/blae058"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/1c750a6b0307-v1-mobile.webp"><img src="./perfil/artigos/1c750a6b0307-v1.webp" width="100%" alt="2025 · Biological Journal of the Linnean Society — Hide and seek: chemical cues drive site preference among potential mates and intraguild competitors — DOI 10.1093/biolinnean/blae058"></picture></a>
+</p>
+<!-- ORCID:END -->
+
+<p>
+<a href="https://doi.org/10.66717/9788595612655"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/capitulo-8-mobile.webp"><img src="./perfil/artigos/capitulo-8.webp" width="100%" alt="Capítulo 8 — Alerta de spoiler: o potencial da inteligência artificial no monitoramento do escorpionismo no Brasil. Welton Dionisio-da-Silva, Gabriel P. G. Proença e Rodrigo H. Willemart. Escorpiões: biologia, controle e manejo (2026). DOI do livro 10.66717/9788595612655"></picture></a>
+</p>
+
 ### Formação e atuação
 
 Sou pesquisador de pós-doutorado na Universidade de São Paulo (USP), onde desenvolvo modelos preditivos com redes neurais artificiais. No [ANTARES](https://antares-sistema.streamlit.app/), estudo como antecipar o risco de acidentes com escorpiões nos municípios paulistas.

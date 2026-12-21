@@ -1,9 +1,11 @@
-"""Gera os cartões do perfil com base nos cinco registros públicos do ORCID.
+"""Gera os cartões das três publicações mais recentes do ORCID.
 
 Atualize perfil/artigos/artigos.json em ordem decrescente e execute
 python scripts/artigos.py. Dependências: reportlab, PyMuPDF, Pillow e ImageMagick.
 FONT_DIR aponta para Inter e Playfair Display em TTF (pacotes Expo Google Fonts).
 Os cartões existentes são reutilizados. Para mudar o design, altere EDITION.
+Para capítulos, use tipo "book-chapter", o livro em "periodico" e, quando
+o DOI identificar o livro inteiro, defina "doi_do_livro" como true.
 """
 import hashlib
 import html
@@ -95,7 +97,8 @@ class Card:
         palette = {
             'escorpiao': ('#1d543e', '#bad5ae'), 'som': ('#553a2d', '#edd5b9'),
             'ondas': ('#1e5261', '#bddcdb'), 'ossiculo': ('#2a5245', '#c0d7bd'),
-            'labirinto': ('#594736', '#e2d7b8'), 'artigo': (GREEN, '#bad5ae')
+            'labirinto': ('#594736', '#e2d7b8'), 'artigo': (GREEN, '#bad5ae'),
+            'livro': (GREEN, '#bcd6b0')
         }
         fg, bg = palette[key]
         c.setFillColor(HexColor(bg))
@@ -110,6 +113,21 @@ class Card:
             c.scale(1, -1)
             c.rotate(18)
             c.drawImage(str(ROOT/'scripts/escorpiao.webp'), -41, -27, 82, 54, mask='auto')
+        elif key == 'livro':
+            c.scale(1, -1)
+            c.setLineWidth(1.7)
+            for s in (-1, 1):
+                page = c.beginPath()
+                page.moveTo(0, 12)
+                page.curveTo(6*s, 18, 14*s, 17, 23*s, 17)
+                page.lineTo(23*s, -13)
+                page.curveTo(12*s, -13, 6*s, -12, 0, -18)
+                page.close()
+                c.drawPath(page)
+                for v in (9, 3, -3):
+                    c.bezier(5*s, v-2, 9*s, v, 13*s, v, 18*s, v)
+                c.bezier(0, -21, 8*s, -16, 17*s, -17, 27*s, -17)
+                c.line(27*s, -17, 27*s, 13)
         elif key == 'som':
             for i in range(-16, 17):
                 length = 1 + (.7 + .3*math.cos(i*2.65)) * (
@@ -159,44 +177,60 @@ class Card:
         path.write_bytes(result.stdout)
 
 
+def labels(item):
+    parts = [item['ano']]
+    if item.get('tipo') == 'book-chapter':
+        parts.append(('Capítulo ' + str(item.get('capitulo', ''))).strip())
+    parts.append(item['periodico'])
+    return ' · '.join(parts), 'DOI do livro' if item.get('doi_do_livro') else 'DOI'
+
+
 def render(item, mobile, path):
     w = 400 if mobile else 782
     if not item:
         c = Card(w, 45 if mobile else 55)
-        c.text(14 if mobile else 23, 30 if mobile else 37, 'Artigos recentes', 'H', 22 if mobile else 28)
+        c.text(14 if mobile else 23, 30 if mobile else 37, 'Publicações recentes', 'H', 22 if mobile else 28)
         c.text(w-111 if mobile else 637, 28 if mobile else 35, 'Ver ORCID', 'B', 13 if mobile else 15, GREEN)
         c.arrow(w-28 if mobile else 741, 18 if mobile else 23, 11 if mobile else 12)
         return c.save(path)
 
     # Em telas largas, compartilhe a linha do periódico com o DOI se houver espaço.
-    meta = item['ano'] + ' · ' + item['periodico']
+    meta, doi_label = labels(item)
+    offset = 78 if item.get('doi_do_livro') else 30
+    meta_size = 13.5 if mobile else (13 if item.get('doi_do_livro') else 14)
     code = item['doi']
     size, leading, x = (16.5, 20.5, 14) if mobile else (17.6, 22, 99)
     usable = 370 if mobile else 621
-    inline = not mobile and width(meta, 'B', 14) + width(code, 'S', 13) + 52 < usable
-    journal = wrap(meta, 307 if mobile else usable, 'B', 13.5 if mobile else 14)
+    inline = not mobile and width(meta, 'B', meta_size) + width(code, 'S', 13) + offset + 14 < usable
+    journal = wrap(meta, 307 if mobile else usable, 'B', meta_size)
+    if mobile and item.get('tipo') == 'book-chapter':
+        journal = [meta.rsplit(' · ', 1)[0]] + wrap(item['periodico'], 307, 'B', meta_size)
     title = wrap(item['titulo'], usable, 'H', size)
-    dois = wrap(code, usable - 32, 'S', 13)
+    dois = wrap(code, usable - offset - 2, 'S', 13)
+    authors = wrap(item['autores'], usable, 'S', 13.5) if item.get('autores') else []
     top = (51 if mobile else 46) + (len(journal) - 1) * 16
-    last = top + (len(title)-1) * leading
+    last_title = top + (len(title)-1) * leading
+    last = last_title + (6 + 17 * len(authors) if authors else 0)
     height = math.ceil(last + (18 if inline else 36 + 16*(len(dois)-1)))
     c = Card(w, height)
     c.icon(item.get('icone', 'artigo'), 27 if mobile else 53,
            19 + (len(journal)-1)*8 if mobile else height/2, .34 if mobile else .68)
     for k, label in enumerate(journal):
         c.text(51 if mobile else x, (24 if mobile else 21)+16*k, label,
-               'B', 13.5 if mobile else 14, GREEN)
+               'B', meta_size, GREEN)
     for k, row in enumerate(title):
         cursor = x
         for word in row.split():
             face = 'I' if word in ('Thyonidium', 'seguroensis') else 'H'
             c.text(cursor, top + leading*k, word, face, size)
             cursor += width(word, face, size) + width(' ', 'H', size)
-    doi_x = x + usable - width(code, 'S', 13) - 30 if inline else x
+    for k, row in enumerate(authors):
+        c.text(x, last_title + 23 + 17*k, row, 'S', 13.5)
+    doi_x = x + usable - width(code, 'S', 13) - offset if inline else x
     doi_y = 21 if inline else last + 22
-    c.text(doi_x, doi_y, 'DOI', 'B', 12, GREEN)
+    c.text(doi_x, doi_y, doi_label, 'B', 12, GREEN)
     for k, label in enumerate(dois):
-        c.text(doi_x + 30, doi_y + 16*k, label, 'S', 13, GREEN)
+        c.text(doi_x + offset, doi_y + 16*k, label, 'S', 13, GREEN)
     c.arrow(372 if mobile else 741, 13 if mobile else height/2-7, 12 if mobile else 14)
     c.save(path)
 
@@ -207,10 +241,12 @@ def card(item):
         if not re.fullmatch(r'10\.[0-9]{4,9}/[^\s<>"]+', doi):
             raise ValueError(f'DOI inválido: {doi}')
         url = 'https://doi.org/' + quote(doi, safe='/.-_():;')
-        alt = f"{item['ano']} · {item['periodico']} — {item['titulo']} — DOI {doi}"
+        meta, doi_label = labels(item)
+        authors = ' — ' + item['autores'] if item.get('autores') else ''
+        alt = f"{meta} — {item['titulo']}{authors} — {doi_label} {doi}"
         name = hashlib.sha256(json.dumps(item, sort_keys=True).encode()).hexdigest()[:12]
     else:
-        url, alt, name = ORCID, 'Artigos recentes — Ver ORCID de Welton Dionisio-da-Silva', 'orcid'
+        url, alt, name = ORCID, 'Publicações recentes — Ver ORCID de Welton Dionisio-da-Silva', 'publicacoes'
     paths = []
     for mobile in (False, True):
         file = OUT / (name + '-' + EDITION + ('-mobile' if mobile else '') + '.webp')
@@ -224,8 +260,8 @@ def card(item):
 
 def main():
     items = json.loads((OUT/'artigos.json').read_text(encoding='utf-8'))
-    if len(items) != 5 or len({a['doi'].lower() for a in items}) != 5:
-        raise ValueError('Forneça cinco artigos com DOIs distintos.')
+    if len(items) != 3 or len({a['doi'].lower() for a in items}) != 3:
+        raise ValueError('Forneça três publicações com DOIs distintos.')
     readme = ROOT / 'README.md'
     md = readme.read_text(encoding='utf-8')
     if md.count(START) != 1 or md.count(END) != 1 or md.index(START) > md.index(END):

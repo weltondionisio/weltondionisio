@@ -1,59 +1,33 @@
-<h1>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  Olá, eu sou Welton Dionisio!
-</h1>
+<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/capa-mobile.webp"><img src="./perfil/capa.webp" width="100%" alt="Welton Dionisio — Ciência de dados na USP. Pesquiso como prever o risco de escorpionismo com inteligência artificial."></picture>
 
-- Analiso dados nas linguagens R e Python e construo modelos preditivos
-- Versionando aqui alguns códigos e análises que executei
+<p align="center">
+  <a href="http://lattes.cnpq.br/5824616728541618"><strong>Lattes ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://orcid.org/0000-0002-3847-4418"><strong>ORCID ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.researchgate.net/profile/Welton-Dionisio-Da-Silva"><strong>ResearchGate ↗</strong></a>
+</p>
 
----
+<p>
+<a href="https://github.com/weltondionisio/antares-sistema"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/antares-mobile.webp"><img src="./perfil/antares.webp" width="100%" alt="Pesquisa e ensino — ANTARES, sistema de previsão de escorpionismo"></picture></a><br>
+<a href="https://github.com/weltondionisio/USP_Modelos_Computacionais_Aplicados_a_Dados_Biologicos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/modelos-mobile.webp"><img src="./perfil/modelos.webp" width="100%" alt="Modelos Computacionais Aplicados a Dados Biológicos — disciplina de pós-graduação da USP"></picture></a><br>
+<a href="https://github.com/weltondionisio/USP_Redes_Neurais_Artificiais"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/redes-mobile.webp"><img src="./perfil/redes.webp" width="100%" alt="Modelagem de Dados com Redes Neurais Artificiais — disciplina de pós-graduação da USP"></picture></a>
+</p>
 
-<h1>Formação & Atuação</h1>
+### Formação e atuação
 
-- Pesquisador de pós-doutorado em projeto com redes neurais artificiais na Universidade de São Paulo (USP)
-- Pós-graduado (Lato Sensu) em: Data Science (360h) e Engenharia de Software (500h)
-- MBA em Big Data e Inteligência Competitiva (360h)
-- Doutor em Ciências Biológicas (UFPB)
+Sou pesquisador de pós-doutorado na Universidade de São Paulo (USP), onde desenvolvo modelos preditivos com redes neurais artificiais. No [ANTARES](https://antares-sistema.streamlit.app/), estudo como antecipar o risco de acidentes com escorpiões nos municípios paulistas.
 
-  
----
-<h1>Tecnologias</h1>
+- Doutorado em Ciências Biológicas pela Universidade Federal da Paraíba (UFPB)
+- Especializações em Data Science (360 h) e Engenharia de Software (500 h)
+- MBA em Big Data e Inteligência Competitiva (360 h)
 
-<div id="badges">
-  <img src= "https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=Python&logoColor=white"/>
-  <img src= "https://img.shields.io/badge/R-276DC3.svg?style=for-the-badge&logo=R&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge&logo=PostgreSQL&logoColor=white"/>
-  <img src= "https://img.shields.io/badge/Power%20BI-F2C811.svg?style=for-the-badge&logo=Power-BI&logoColor=black"/>
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"/>
-  <img src= "https://img.shields.io/badge/scikitlearn-F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src= "https://img.shields.io/badge/TensorFlow-FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white"/>
-  <br>
-  <img src= "https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white"/>
-  <img src= "https://img.shields.io/badge/Apache%20Spark-E25A1C?logo=apachespark&logoColor=fff&style=for-the-badge"/>
-  <img src= "https://img.shields.io/badge/SciPy-8CAAE6.svg?style=for-the-badge&logo=SciPy&logoColor=white"/>
-  <img src= "https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src= "https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src= "https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white"/>
-</div>
+<details>
+<summary><strong>Tecnologias que utilizo</strong></summary>
 
-<h1>Outras redes</h1>
-<div id="badges">
-  <a href="https://www.instagram.com/dr.dosdados/">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram Badge"/>
-  </a>
-  <a href="https://www.researchgate.net/profile/Welton-Dionisio-Da-Silva">
-    <img src="https://img.shields.io/badge/ResearchGate-00CCBB.svg?style=for-the-badge&logo=ResearchGate&logoColor=white" alt="RG Badge"/>
-  </a>
-    <a href="http://lattes.cnpq.br/5824616728541618">
-    <img src="https://img.shields.io/badge/cv_lattes-blue?style=for-the-badge" alt="Lattes Badge"/>
-  </a>
-  <a href="https://orcid.org/0000-0002-3847-4418">
-    <img src="https://img.shields.io/badge/ORCID-A6CE39.svg?style=for-the-badge&logo=ORCID&logoColor=white" alt="Orcid Badge"/>
-  </a>
-<!---
-weltondionisio/weltondionisio is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-<a href="https://www.linkedin.com/in/weltondionisio/">
-   <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
---->
+- **Análise de dados e mapas** — Python, R, SciPy, QGIS e Power BI
+- **Aprendizado de máquina** — scikit-learn, TensorFlow e Keras
+- **Bancos de dados e processamento** — PostgreSQL, MongoDB e Apache Spark
+- **Ambientes e automação** — Docker e GitHub Actions
+
+</details>
+
+[Instagram · @dr.dosdados](https://www.instagram.com/dr.dosdados/)

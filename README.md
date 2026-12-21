@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/capa-traco-mobile.webp"><img src="./perfil/capa-traco.webp" width="100%" alt="Welton Dionisio — Ciência de dados na USP. Pesquiso como prever o risco de escorpionismo com inteligência artificial."></picture>
+<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/capa-mobile.webp"><img src="./perfil/verde/capa.webp" width="100%" alt="Dr. Welton Dionisio — Ciência de dados na USP. Pesquiso como prever o risco de escorpionismo com inteligência artificial."></picture>
 
 <p align="center">
   <a href="http://lattes.cnpq.br/5824616728541618"><strong>Lattes ↗</strong></a> &nbsp; · &nbsp;
@@ -7,9 +7,10 @@
 </p>
 
 <p>
-<a href="https://github.com/weltondionisio/antares-sistema"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/antares-traco-mobile.webp"><img src="./perfil/antares-traco.webp" width="100%" alt="Pesquisa e ensino — ANTARES, sistema de previsão de escorpionismo"></picture></a><br>
-<a href="https://github.com/weltondionisio/USP_Modelos_Computacionais_Aplicados_a_Dados_Biologicos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/modelos-mobile.webp"><img src="./perfil/modelos.webp" width="100%" alt="Modelos Computacionais Aplicados a Dados Biológicos — disciplina de pós-graduação da USP"></picture></a><br>
-<a href="https://github.com/weltondionisio/USP_Redes_Neurais_Artificiais"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/redes-mobile.webp"><img src="./perfil/redes.webp" width="100%" alt="Modelagem de Dados com Redes Neurais Artificiais — disciplina de pós-graduação da USP"></picture></a>
+<a href="https://github.com/weltondionisio/antares-sistema"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/antares-mobile.webp"><img src="./perfil/verde/antares.webp" width="100%" alt="Pesquisa, ensino e divulgação — ANTARES, sistema de previsão de escorpionismo"></picture></a><br>
+<a href="https://github.com/weltondionisio/USP_Modelos_Computacionais_Aplicados_a_Dados_Biologicos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/modelos-mobile.webp"><img src="./perfil/verde/modelos.webp" width="100%" alt="Modelos Computacionais Aplicados a Dados Biológicos — disciplina de pós-graduação da USP"></picture></a><br>
+<a href="https://github.com/weltondionisio/USP_Redes_Neurais_Artificiais"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/redes-mobile.webp"><img src="./perfil/verde/redes.webp" width="100%" alt="Modelagem de Dados com Redes Neurais Artificiais — disciplina de pós-graduação da USP"></picture></a><br>
+<a href="https://www.instagram.com/dr.dosdados/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/otto-mobile.webp"><img src="./perfil/verde/otto.webp" width="100%" alt="@dr.dosdados — Rob. Otto no Instagram"></picture></a>
 </p>
 
 ### Formação e atuação
@@ -38,5 +39,3 @@ Sou pesquisador de pós-doutorado na Universidade de São Paulo (USP), onde dese
   <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 </div>
-
-[Instagram · @dr.dosdados](https://www.instagram.com/dr.dosdados/)

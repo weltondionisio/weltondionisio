@@ -27,7 +27,7 @@ OUT = ROOT / 'perfil/artigos'
 FONTS = Path(os.getenv('FONT_DIR', '/usr/share/fonts/truetype/artifacts'))
 RAW = 'https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/'
 ORCID = 'https://orcid.org/0000-0002-3847-4418'
-EDITION = 'v1'
+EDITION = 'v2'
 START, END = '<!-- ORCID:START -->', '<!-- ORCID:END -->'
 INK, GREEN, PAPER = '#17241d', '#214a33', '#d9e9c8'
 for key, family, variant in [
@@ -162,36 +162,42 @@ class Card:
 def render(item, mobile, path):
     w = 400 if mobile else 782
     if not item:
-        c = Card(w, 58 if mobile else 75)
-        c.text(16 if mobile else 26, 38 if mobile else 49, 'Artigos recentes', 'H', 23 if mobile else 31)
-        c.text(w-116 if mobile else 634, 35 if mobile else 46, 'Ver ORCID', 'B', 13 if mobile else 15, GREEN)
-        c.arrow(w-31 if mobile else 735, 25 if mobile else 34, 11 if mobile else 12)
+        c = Card(w, 45 if mobile else 55)
+        c.text(14 if mobile else 23, 30 if mobile else 37, 'Artigos recentes', 'H', 22 if mobile else 28)
+        c.text(w-111 if mobile else 637, 28 if mobile else 35, 'Ver ORCID', 'B', 13 if mobile else 15, GREEN)
+        c.arrow(w-28 if mobile else 741, 18 if mobile else 23, 11 if mobile else 12)
         return c.save(path)
 
-    title_size, leading, x = (17, 22, 17) if mobile else (18.3, 24, 136)
-    meta = item['ano'] + '   ·   ' + item['periodico']
-    journal = wrap(meta, 280 if mobile else 565, 'B', 14)
-    title = wrap(item['titulo'], 362 if mobile else 567, 'H', title_size)
-    dois = wrap(item['doi'], 319 if mobile else 520, 'S', 13)
-    top = max(76, 39 + len(journal)*18) if mobile else 55 + (len(journal)-1)*18
-    bottom = top + len(title)*leading + (4 if mobile else 9)
-    height = bottom + 19 + (len(dois)-1)*17
+    # Em telas largas, compartilhe a linha do periódico com o DOI se houver espaço.
+    meta = item['ano'] + ' · ' + item['periodico']
+    code = item['doi']
+    size, leading, x = (16.5, 20.5, 14) if mobile else (17.6, 22, 99)
+    usable = 370 if mobile else 621
+    inline = not mobile and width(meta, 'B', 14) + width(code, 'S', 13) + 52 < usable
+    journal = wrap(meta, 307 if mobile else usable, 'B', 13.5 if mobile else 14)
+    title = wrap(item['titulo'], usable, 'H', size)
+    dois = wrap(code, usable - 32, 'S', 13)
+    top = (51 if mobile else 46) + (len(journal) - 1) * 16
+    last = top + (len(title)-1) * leading
+    height = math.ceil(last + (18 if inline else 36 + 16*(len(dois)-1)))
     c = Card(w, height)
-    c.icon(item.get('icone', 'artigo'), 36 if mobile else 69, 32 if mobile else height/2,
-           .49 if mobile else 1)
+    c.icon(item.get('icone', 'artigo'), 27 if mobile else 53,
+           19 + (len(journal)-1)*8 if mobile else height/2, .34 if mobile else .68)
     for k, label in enumerate(journal):
-        c.text(69 if mobile else x, (36 - (len(journal)-1)*8 if mobile else 27)+18*k,
-               label, 'B', 14, GREEN)
+        c.text(51 if mobile else x, (24 if mobile else 21)+16*k, label,
+               'B', 13.5 if mobile else 14, GREEN)
     for k, row in enumerate(title):
         cursor = x
         for word in row.split():
             face = 'I' if word in ('Thyonidium', 'seguroensis') else 'H'
-            c.text(cursor, top + leading*k, word, face, title_size)
-            cursor += width(word, face, title_size) + width(' ', 'H', title_size)
-    c.text(x, bottom, 'DOI', 'B', 12, GREEN)
-    for k, code in enumerate(dois):
-        c.text(x+33, bottom+17*k, code, 'S', 13, GREEN)
-    c.arrow(369 if mobile else 732, 25 if mobile else height/2-8, 13 if mobile else 15)
+            c.text(cursor, top + leading*k, word, face, size)
+            cursor += width(word, face, size) + width(' ', 'H', size)
+    doi_x = x + usable - width(code, 'S', 13) - 30 if inline else x
+    doi_y = 21 if inline else last + 22
+    c.text(doi_x, doi_y, 'DOI', 'B', 12, GREEN)
+    for k, label in enumerate(dois):
+        c.text(doi_x + 30, doi_y + 16*k, label, 'S', 13, GREEN)
+    c.arrow(372 if mobile else 741, 13 if mobile else height/2-7, 12 if mobile else 14)
     c.save(path)
 
 

@@ -24,11 +24,9 @@
 
 ### Formação e atuação
 
-Sou pesquisador de pós-doutorado na Universidade de São Paulo (USP), onde desenvolvo modelos preditivos com redes neurais artificiais. No [ANTARES](https://antares-sistema.streamlit.app/), estudo como antecipar o risco de acidentes com escorpiões nos municípios paulistas.
+Sou pós-doutorando na Universidade de São Paulo (USP), onde desenvolvo pesquisas na interface entre ecologia, ciência de dados e inteligência artificial. Trabalho principalmente com processamento de linguagem natural e redes neurais otimizadas por algoritmos metaheurísticos, com aplicações em biodiversidade, educação e saúde pública.
 
-- Doutorado em Ciências Biológicas pela Universidade Federal da Paraíba (UFPB)
-- Especializações em Data Science (360 h) e Engenharia de Software (500 h)
-- MBA em Big Data e Inteligência Competitiva (360 h)
+Sou doutor em Ciências Biológicas pela UFPB, mestre em Biologia Animal pela UFPE, especialista em Data Science e Engenharia de Software, com MBA em Big Data.
 
 ### Tecnologias que utilizo
 

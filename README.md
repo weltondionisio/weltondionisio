@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/capa-mobile.webp"><img src="./perfil/verde/capa.webp" width="100%" alt="Dr. Welton Dionisio — Ciência de dados na USP. Pesquiso como prever o risco de escorpionismo com inteligência artificial."></picture>
+<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/capa-usp-mobile.webp"><img src="./perfil/verde/capa-usp.webp" width="100%" alt="Dr. Welton Dionisio — Pós-doutorado / Universidade de São Paulo (USP)"></picture>
 
 <p align="center">
   <a href="http://lattes.cnpq.br/5824616728541618"><strong>Lattes ↗</strong></a> &nbsp; · &nbsp;
@@ -9,7 +9,7 @@
 <p>
 <a href="https://github.com/weltondionisio/antares-sistema"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/antares-mobile.webp"><img src="./perfil/verde/antares.webp" width="100%" alt="Pesquisa, ensino e divulgação — ANTARES, sistema de previsão de escorpionismo"></picture></a><br>
 <a href="https://github.com/weltondionisio/USP_Modelos_Computacionais_Aplicados_a_Dados_Biologicos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/modelos-mobile.webp"><img src="./perfil/verde/modelos.webp" width="100%" alt="Modelos Computacionais Aplicados a Dados Biológicos — disciplina de pós-graduação da USP"></picture></a><br>
-<a href="https://github.com/weltondionisio/USP_Redes_Neurais_Artificiais"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/redes-mobile.webp"><img src="./perfil/verde/redes.webp" width="100%" alt="Modelagem de Dados com Redes Neurais Artificiais — disciplina de pós-graduação da USP"></picture></a><br>
+<a href="https://github.com/weltondionisio/USP_Redes_Neurais_Artificiais"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/redes-usp-mobile.webp"><img src="./perfil/verde/redes-usp.webp" width="100%" alt="Modelagem de dados com Redes Neurais Artificiais — disciplina de pós-graduação da USP"></picture></a><br>
 <a href="https://www.instagram.com/dr.dosdados/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/otto-ig-mobile.webp"><img src="./perfil/verde/otto-ig.webp" width="100%" alt="IG para divulgação científica — Falo sobre dados, ciência e tecnologia no @dr.dosdados"></picture></a>
 </p>
 

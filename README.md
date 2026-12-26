@@ -6,6 +6,8 @@
 - Analiso dados nas linguagens R e Python e construo modelos preditivos
 - Versionando aqui alguns códigos e análises que executei
 
+[**LinkedIn ↗**](https://www.linkedin.com/in/weltondionisio/)   ·   [**ResearchGate ↗**](https://www.researchgate.net/profile/Welton-Dionisio-Da-Silva)   ·   [**Lattes ↗**](http://lattes.cnpq.br/5824616728541618)   ·   [**ORCID ↗**](https://orcid.org/0000-0002-3847-4418)   ·   [**Instagram ↗**](https://www.instagram.com/dr.dosdados/)
+
 ---
 
 <h1>Formação & Atuação</h1>

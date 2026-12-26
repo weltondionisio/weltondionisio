@@ -1,34 +1,4 @@
-<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/capa-usp-mobile.webp"><img src="./perfil/verde/capa-usp.webp" width="100%" alt="Dr. Welton Dionisio — Pós-doutorado / Universidade de São Paulo (USP)"></picture>
-
-<p align="center">
-  <a href="http://lattes.cnpq.br/5824616728541618"><strong>Lattes ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://orcid.org/0000-0002-3847-4418"><strong>ORCID ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.researchgate.net/profile/Welton-Dionisio-Da-Silva"><strong>ResearchGate ↗</strong></a>
-</p>
-
-<p>
-<a href="https://github.com/weltondionisio/antares-sistema"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/sistema-antares-compacto-mobile.webp"><img src="./perfil/verde/sistema-antares-compacto.webp" width="100%" alt="Pesquisa, ensino e divulgação — Sistema ANTARES, previsão de escorpionismo"></picture></a><br>
-<a href="https://github.com/weltondionisio/USP_Modelos_Computacionais_Aplicados_a_Dados_Biologicos"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/modelos-usp-compacto-mobile.webp"><img src="./perfil/verde/modelos-usp-compacto.webp" width="100%" alt="Modelos computacionais aplicados a dados biológicos — Disciplina da USP"></picture></a><br>
-<a href="https://github.com/weltondionisio/USP_Redes_Neurais_Artificiais"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/redes-usp-compacto-mobile.webp"><img src="./perfil/verde/redes-usp-compacto.webp" width="100%" alt="Modelagem de dados com Redes Neurais Artificiais — disciplina de pós-graduação da USP"></picture></a><br>
-<a href="https://www.instagram.com/dr.dosdados/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/verde/otto-ig-compacto-mobile.webp"><img src="./perfil/verde/otto-ig-compacto.webp" width="100%" alt="IG para divulgação científica — Falo sobre dados, ciência e tecnologia no @dr.dosdados"></picture></a>
-</p>
-
-<!-- ORCID:START -->
-<p>
-<a href="https://orcid.org/0000-0002-3847-4418"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/publicacoes-v2-mobile.webp"><img src="./perfil/artigos/publicacoes-v2.webp" width="100%" alt="Publicações recentes — Ver ORCID de Welton Dionisio-da-Silva"></picture></a><br>
-<a href="https://doi.org/10.66717/9788595612655"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/2dd8aab26ede-v2-mobile.webp"><img src="./perfil/artigos/2dd8aab26ede-v2.webp" width="100%" alt="2026 · Capítulo 8 · Escorpiões: biologia, controle e manejo — Alerta de spoiler: o potencial da inteligência artificial no monitoramento do escorpionismo no Brasil — Welton Dionisio-da-Silva, Gabriel P. G. Proença e Rodrigo H. Willemart — DOI do livro 10.66717/9788595612655"></picture></a><br>
-<a href="https://doi.org/10.1186/s12889-026-30152-y"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/9289c06552bd-v2-mobile.webp"><img src="./perfil/artigos/9289c06552bd-v2.webp" width="100%" alt="2026 · BMC Public Health — The invisible stings: public healthcare access as an intrinsic source of bias in reported scorpion stings — DOI 10.1186/s12889-026-30152-y"></picture></a><br>
-<a href="https://doi.org/10.1111/eth.70083"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/weltondionisio/weltondionisio/main/perfil/artigos/fe5e720b13af-v2-mobile.webp"><img src="./perfil/artigos/fe5e720b13af-v2.webp" width="100%" alt="2026 · Ethology — She Doesn’t Whisper: Female-Prominent Stridulation Shaped by Morphology in a Buthid Scorpion and Insights on Its Function — DOI 10.1111/eth.70083"></picture></a>
-</p>
-<!-- ORCID:END -->
-
-### Formação e atuação
-
-Sou pós-doutorando na Universidade de São Paulo (USP), onde desenvolvo pesquisas na interface entre ecologia, ciência de dados e inteligência artificial. Trabalho principalmente com processamento de linguagem natural e redes neurais otimizadas por algoritmos metaheurísticos, com aplicações em biodiversidade, educação e saúde pública.
-
-Sou doutor em Ciências Biológicas pela UFPB, mestre em Biologia Animal pela UFPE, especialista em Data Science e Engenharia de Software, com MBA em Big Data.
-
-### Tecnologias que utilizo
+[![Portfólio](https://img.shields.io/badge/Portfólio-2E7D32?style=for-the-badge&logo=github&logoColor=white)](https://weltondionisio.github.io/)
 
 <div id="badges">
   <img src="https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=Python&logoColor=white" alt="Python"/>
